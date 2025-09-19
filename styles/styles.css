@@ -1,0 +1,50 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-image: url(../images/wall.png)
+}
+
+.menu {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    height : 90px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-bottom: 5px solid #f1a247;
+}
+
+.menu-lives{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.menu-lives img{
+    width: 4.5rem;
+}
+
+.panel{
+    display: flex;
+    margin-top: 1rem;
+    align-items: center;
+    justify-content: center;
+    ;
+}
+
+
+.square {
+    width: 150px;
+    height: 150px;
+    border: #020202 2px solid;
+    background-color: #84d5fa;
+
+}
+
+.enemy {
+    background-image: url("../images/ralph.png");
+    background-size: cover;
+}
